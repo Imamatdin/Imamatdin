@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gliders-dark.gif">
+  <img src="gliders-light.gif" width="100%" alt="Gliders from Conway's Game of Life drifting across the page">
+</picture>
+
 ### Hi, I'm Iko
 
 I'm Imamatdin, a self-taught engineer in Tashkent. I got my first laptop at 17 and have been building ever since.
