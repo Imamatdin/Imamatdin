@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
-  <img src="hero-light.svg" width="100%" alt="Imamatdin Sultaniyazov, self-taught engineer in Tashkent building AI systems, security tools and physics simulations">
+  <source media="(prefers-color-scheme: dark)" srcset="sig-dark.svg">
+  <img src="sig-light.svg" width="100%" alt="Imamatdin Sultaniyazov, self-taught engineer in Tashkent building AI systems, security tools and physics simulations">
 </picture>
 
 &nbsp;
